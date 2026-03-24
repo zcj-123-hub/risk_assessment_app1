@@ -1,0 +1,2 @@
+﻿created_at,operator,applicant_name,loan_amount,annual_income,credit_score,risk_score,risk_level,decision,lending_eligibility,debt_ratio,monthly_payment,privacy_mode,encrypted_score
+2026-03-24 21:54:44,user,张三,800000,300000,720,34,E（高风险）,建议拒绝,不建议放贷,0.7973,4932.57,False,
