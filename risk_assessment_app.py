@@ -11,7 +11,7 @@ import plotly.express as px
 import streamlit as st
 
 try:
-    import tenseal as ts
+    # import tenseal as ts
     CKKS_AVAILABLE = True
 except Exception:
     ts = None
@@ -565,7 +565,6 @@ def render_login_page():
         f"""
         <div class="hero-card">
             <h1 style="margin-bottom: 0.3rem;">🔐 {APP_TITLE}</h1>
-            <p style="margin: 0; opacity: 0.95;">支持 CKKS 同态加密、管理员后台和 PDF 报告导出</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -573,7 +572,7 @@ def render_login_page():
 
     c1, c2, c3 = st.columns([1, 1.2, 1])
     with c2:
-        st.markdown('<div class="login-card">', unsafe_allow_html=True)
+        # st.markdown('<div class="login-card">', unsafe_allow_html=True)
         st.subheader("登录系统")
         username = st.text_input("用户名")
         password = st.text_input("密码", type="password")
@@ -606,8 +605,8 @@ def render_app_page():
     )
 
     top1, top2, top3 = st.columns([1, 1, 1])
-    with top1:
-        st.info("手机端可直接通过浏览器访问部署后的公网链接。")
+    # with top1:
+    #     st.info("手机端可直接通过浏览器访问部署后的公网链接。")
     with top2:
         if st.session_state.role == "admin":
             st.success("管理员后台已启用")
